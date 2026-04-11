@@ -1,8 +1,8 @@
-package com.example.examplemod;
+package com.finndog.moogs_structures;
 
 import net.fabricmc.api.ModInitializer;
 
-public class ExampleMod implements ModInitializer {
+public class MoogsStructuresFabric implements ModInitializer {
     
     @Override
     public void onInitialize() {

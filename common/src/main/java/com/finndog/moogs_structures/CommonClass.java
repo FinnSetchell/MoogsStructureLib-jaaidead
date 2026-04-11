@@ -1,6 +1,6 @@
-package com.example.examplemod;
+package com.finndog.moogs_structures;
 
-import com.example.examplemod.platform.Services;
+import com.finndog.moogs_structures.platform.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
 

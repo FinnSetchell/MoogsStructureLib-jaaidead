@@ -16,7 +16,7 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "com.example.examplemod.ExampleMod"
+          "com.finndog.moogs_structures.MoogsStructuresFabric"
         ]
     },
     "mixins": [

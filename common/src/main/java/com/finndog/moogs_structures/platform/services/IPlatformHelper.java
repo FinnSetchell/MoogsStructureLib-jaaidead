@@ -1,4 +1,4 @@
-package com.example.examplemod.platform.services;
+package com.finndog.moogs_structures.platform.services;
 
 public interface IPlatformHelper {
 

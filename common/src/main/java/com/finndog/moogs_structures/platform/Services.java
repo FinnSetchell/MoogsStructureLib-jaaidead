@@ -1,7 +1,7 @@
-package com.example.examplemod.platform;
+package com.finndog.moogs_structures.platform;
 
-import com.example.examplemod.Constants;
-import com.example.examplemod.platform.services.IPlatformHelper;
+import com.finndog.moogs_structures.Constants;
+import com.finndog.moogs_structures.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 
