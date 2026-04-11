@@ -13,7 +13,7 @@ public class MoogsStructuresForge {
 
         // Use Forge to bootstrap the Common mod.
         Constants.LOG.info("Hello Forge world!");
-        CommonClass.init();
+        MoogsStructuresCommon.init();
 
     }
 }
