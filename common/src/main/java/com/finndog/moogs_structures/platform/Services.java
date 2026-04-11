@@ -2,6 +2,7 @@ package com.finndog.moogs_structures.platform;
 
 import com.finndog.moogs_structures.Constants;
 import com.finndog.moogs_structures.platform.services.IPlatformHelper;
+import com.finndog.moogs_structures.platform.services.IPlatformRegistry;
 
 import java.util.ServiceLoader;
 
@@ -14,7 +15,7 @@ public class Services {
     // For example this can be used to check if the code is running on Forge vs Fabric, or to ask the modloader if another
     // mod is loaded.
     public static final IPlatformHelper PLATFORM = load(IPlatformHelper.class);
-
+    public static final IPlatformRegistry PLATFORM_REGISTRY = load(IPlatformRegistry.class);
     // This code is used to load a service for the current environment. Your implementation of the service must be defined
     // manually by including a text file in META-INF/services named with the fully qualified class name of the service.
     // Inside the file you should write the fully qualified class name of the implementation to load for the platform. For
@@ -24,7 +25,9 @@ public class Services {
         final T loadedService = ServiceLoader.load(clazz)
                 .findFirst()
                 .orElseThrow(() -> new NullPointerException("Failed to load service for " + clazz.getName()));
-        Constants.LOG.debug("Loaded {} for service {}", loadedService, clazz);
+        Constants.LOGGER.debug("Loaded {} for service {}", loadedService, clazz);
         return loadedService;
+
+
     }
 }

@@ -1,5 +1,6 @@
 {
-    "schemaVersion": 1,
+  "accessWidener": "META-INF/moogs_structures.accesswidener",
+  "schemaVersion": 1,
     "id": "${mod_id}",
     "version": "${version}",
     "name": "${mod_name}",

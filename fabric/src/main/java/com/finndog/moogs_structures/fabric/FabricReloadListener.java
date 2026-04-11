@@ -1,0 +1,32 @@
+package com.finndog.moogs_structures.fabric;
+
+import net.fabricmc.fabric.api.resource.IdentifiableResourceReloadListener;
+import net.minecraft.resources.Identifier;
+import net.minecraft.server.packs.resources.PreparableReloadListener;
+
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.Executor;
+
+public class FabricReloadListener implements IdentifiableResourceReloadListener {
+
+    private final Identifier id;
+    private final PreparableReloadListener listener;
+
+    public FabricReloadListener(Identifier id, PreparableReloadListener listener) {
+        this.id = id;
+        this.listener = listener;
+    }
+
+
+    @Override
+    public Identifier getFabricId() {
+        return id;
+    }
+
+
+
+    @Override
+    public CompletableFuture<Void> reload(SharedState sharedState, Executor executor, PreparationBarrier preparationBarrier, Executor executor2) {
+        return listener.reload(sharedState, executor, preparationBarrier, executor2);
+    }
+}

@@ -4,9 +4,19 @@
   "package": "com.finndog.moogs_structures.mixin",
   "refmap": "${mod_id}.refmap.json",
   "compatibilityLevel": "JAVA_18",
-  "mixins": [],
+  "mixins": [
+    "resources.NamespaceResourceManagerAccessor",
+    "structures.ListPoolElementAccessor",
+    "structures.LocateCommandMixin",
+    "structures.PoolElementStructurePieceAccessor",
+    "structures.SinglePoolElementAccessor",
+    "structures.StructurePieceAccessor",
+    "structures.StructurePoolAccessor",
+    "structures.StructureProcessorAccessor",
+    "structures.StructureTemplateManagerAccessor",
+    "structures.TemplateAccessor"
+],
   "client": [
-    "MixinMinecraft"
   ],
   "server": [],
   "injectors": {

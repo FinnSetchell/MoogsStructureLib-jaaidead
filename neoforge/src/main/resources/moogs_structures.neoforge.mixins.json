@@ -3,9 +3,8 @@
   "minVersion": "0.8",
   "package": "com.finndog.moogs_structures.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": ["neoforge.structures.StructurePoolMixin"],
   "client": [
-    "MixinTitleScreen"
   ],
   "server": [],
   "injectors": {
