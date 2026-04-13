@@ -1,8 +1,9 @@
 package com.finndog.moogs_structures.modinit.registry;
 
-import com.finndog.moogs_structures.platform.Services;
+import dev.architectury.injectables.annotations.ExpectPlatform;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
+import org.apache.commons.lang3.NotImplementedException;
 import org.apache.commons.lang3.tuple.Pair;
 
 import java.util.function.Supplier;
@@ -13,13 +14,13 @@ public class ResourcefulRegistries {
         return new ResourcefulRegistryChild<>(parent);
     }
 
+    @ExpectPlatform
     public static <T> ResourcefulRegistry<T> create(Registry<T> registry, String id) {
-        return Services.PLATFORM_REGISTRY.create(registry, id);
+        throw new NotImplementedException();
     }
 
-    public static <T, K extends Registry<T>> Pair<Supplier<CustomRegistryLookup<T>>, ResourcefulRegistry<T>> createCustomRegistryInternal(
-            String modId, ResourceKey<K> key, boolean save, boolean sync, boolean allowModification
-    ) {
-        return Services.PLATFORM_REGISTRY.createCustomRegistryInternal(modId, key, save, sync, allowModification);
+    @ExpectPlatform
+    public static <T, K extends Registry<T>> Pair<Supplier<CustomRegistryLookup<T>>, ResourcefulRegistry<T>> createCustomRegistryInternal(String modId, ResourceKey<K> key, boolean save, boolean sync, boolean allowModification) {
+        throw new NotImplementedException();
     }
 }
